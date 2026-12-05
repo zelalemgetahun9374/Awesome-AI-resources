@@ -146,6 +146,8 @@ Different kinds of resources for learning and practicing artificial intelligence
 ## AI Applications
 * [Avatarify AI Photorealistic Avatars in Realtime](https://avatarify.ai/)
 
+
+* [ViralForge](https://github.com/fendouai/ViralForge) - Local video structure analysis and editable VFML project exports through CLI and MCP; generation adapters remain incomplete.
 ## Free AI Data Science Tools
 * [Google Data Studio - a data visualization tool to generate interactive dashboard](https://datastudio.google.com)
 * [Tableau for Students one year free](https://www.tableau.com/academic/students)
