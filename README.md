@@ -146,6 +146,8 @@ Different kinds of resources for learning and practicing artificial intelligence
 ## AI Applications
 * [Avatarify AI Photorealistic Avatars in Realtime](https://avatarify.ai/)
 
+
+* [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured drawing instructions, recorded whiteboard lessons and model comparisons; new generation requires model API keys.
 ## Free AI Data Science Tools
 * [Google Data Studio - a data visualization tool to generate interactive dashboard](https://datastudio.google.com)
 * [Tableau for Students one year free](https://www.tableau.com/academic/students)
