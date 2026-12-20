@@ -149,6 +149,7 @@ Different kinds of resources for learning and practicing artificial intelligence
 ## Free AI Data Science Tools
 * [Google Data Studio - a data visualization tool to generate interactive dashboard](https://datastudio.google.com)
 * [Tableau for Students one year free](https://www.tableau.com/academic/students)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## AI communtiy
 * [Kaggle Community](https://www.kaggle.com/discussion)
