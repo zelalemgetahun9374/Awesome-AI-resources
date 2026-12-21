@@ -146,6 +146,8 @@ Different kinds of resources for learning and practicing artificial intelligence
 ## AI Applications
 * [Avatarify AI Photorealistic Avatars in Realtime](https://avatarify.ai/)
 
+
+* [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - An MIT-licensed tutor skill and source-grounded study-path app with permission-gated actions and a no-network mock benchmark; own-material generation requires API keys.
 ## Free AI Data Science Tools
 * [Google Data Studio - a data visualization tool to generate interactive dashboard](https://datastudio.google.com)
 * [Tableau for Students one year free](https://www.tableau.com/academic/students)
